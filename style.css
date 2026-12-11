@@ -1,0 +1,114 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8edf5;
+    font-family: Arial, sans-serif;
+}
+
+/* Calculator */
+.calculator {
+    width: 340px;
+    padding: 25px;
+    background-color: #222831;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+.calculator h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Expression display */
+.expression {
+    min-height: 30px;
+    color: #aaaaaa;
+    text-align: right;
+    font-size: 18px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+/* Main display */
+#display {
+    width: 100%;
+    height: 65px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background-color: #eeeeee;
+    text-align: right;
+    font-size: 30px;
+    color: #222831;
+}
+
+/* Buttons layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* All buttons */
+button {
+    height: 55px;
+    border: none;
+    border-radius: 8px;
+    background-color: #393e46;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover */
+button:hover {
+    background-color: #555b65;
+}
+
+/* Click effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Operators */
+.operator {
+    background-color: #ff9f1c;
+}
+
+/* Clear */
+.clear {
+    background-color: #e63946;
+}
+
+/* Delete */
+.delete {
+    background-color: #607d8b;
+}
+
+/* Equal */
+.equal {
+    background-color: #00a878;
+    grid-row: span 2;
+    height: 120px;
+}
+
+/* Zero */
+.zero {
+    grid-column: span 2;
+}
